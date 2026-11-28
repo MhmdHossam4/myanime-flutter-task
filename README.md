@@ -9,11 +9,11 @@ A Flutter anime browsing application built on top of the Kitsu REST API using `d
 
 | Login | Home | Upcoming |
 | :---: | :---: | :---: |
-| ![Login](screenshots/login.png) | ![Home](screenshots/home.png) | ![Upcoming](screenshots/upcoming.png) |
+| ![Login](screenshots/2.png) | ![Home](screenshots/6.png) | ![Upcoming](screenshots/5.png) |
 
 | Search (No Results) | Drawer | Favourites |
 | :---: | :---: | :---: |
-| ![Search](screenshots/search.png) | ![Drawer](screenshots/drawer.png) | ![Favourites](screenshots/favourites.png) |
+| ![Search](screenshots/1.png) | ![Drawer](screenshots/3.png) | ![Favourites](screenshots/4.png) |
 
 ---
 
